@@ -2,7 +2,8 @@
 
 <p align="center">
   Data Science undergraduate at International University, VNU-HCM<br/>
-  Working toward AI engineering, with research in EEG-based medical AI
+  Research on AI that knows when not to decide: reliable abstention under distribution shift,<br/>
+  from EEG triage to quantum error correction
 </p>
 
 <p align="center">
