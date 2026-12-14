@@ -9,7 +9,7 @@
 <p align="center">
   <a href="mailto:vantrung66055@gmail.com"><img src="https://img.shields.io/badge/Email-vantrung66055%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://orcid.org/0009-0001-9642-8110"><img src="https://img.shields.io/badge/ORCID-0009--0001--9642--8110-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"/></a>
-  <img src="https://img.shields.io/badge/UIST%202026-Poster-0085CA?style=flat-square&logo=acm&logoColor=white" alt="UIST 2026 poster"/>
+  <a href="https://doi.org/10.1145/3830397.3841900"><img src="https://img.shields.io/badge/UIST%202026-Poster-0085CA?style=flat-square&logo=acm&logoColor=white" alt="UIST 2026 poster"/></a>
 </p>
 
 ---
@@ -18,27 +18,28 @@
 
 - 🎓 B.Sc. Data Science, School of Computer Science and Engineering, HCMIU (2025 – 2029)
 - 🧠 First author of **NeuraTriage**, a poster at ACM UIST 2026
-- 🤖 Building RAG systems and data products with small student teams
+- 🤖 Building ML, LLM and data projects, solo and with small student teams
 - ⚔️ Competitive programming (ICPC track) in C++
 - 🧶 Off the keyboard: crochet and Pokémon VGC doubles
 
 ## Research
 
-**NeuraTriage: Quality-Gated No-Decision Interaction for Pre-Hospital EEG Triage Support**
-Accepted at ACM UIST 2026 (Poster, to appear) · CC BY 4.0
-<!-- When the DOI goes live, add: · [doi:10.1145/3830397.3841900](https://doi.org/10.1145/3830397.3841900) -->
+**NeuraTriage: Quality-Gated No-Decision Interaction for Pre-Hospital EEG Triage Support** ([code](https://github.com/LeXuanQue/neuratriage-eeg))
+ACM UIST 2026 (Poster) · CC BY 4.0 · [doi:10.1145/3830397.3841900](https://doi.org/10.1145/3830397.3841900)
 
-An interaction design for EEG-based triage support that checks signal quality first and holds back a decision when the recording is not good enough to trust. Ongoing work covers model validity across recording cohorts and a low-cost two-channel BLE EEG headband.
+A research prototype for EEG-based triage support that checks signal quality first and returns "No Decision" when the recording is not good enough to trust. Ongoing work covers model validity across recording cohorts and patient-level conformal prediction. Not a medical device and not clinically validated.
+
+**Confidence calibration for quantum error correction** (ongoing)
+Benchmarking whether a decoder's confidence stays calibrated when the noise changes.
 
 ## Projects
 
 | Project | What it is | My role | Stack |
 |---|---|---|---|
-| **IELTS Coach AI** | Multi-skill IELTS coaching system on a shared RAG knowledge base. MVP: Reading + Vocabulary | Team lead, RAG core | Python, RAG |
-| **SEA Resource Sustainability Viz** | Interactive site comparing Vietnam's resource and energy sustainability with 7 Southeast Asian countries, using World Bank ESG data | Frontend: page structure and main charts | HTML, CSS, SVG, JavaScript, GitHub Pages |
-| **MovieLens 1M Promotion Analysis** | Which film genres should a streaming service promote to which audience segment? | Data analyst: cleaning, profiling, descriptive statistics | Python |
-
-<!-- Add repo links to the project names above, e.g. [**IELTS Coach AI**](https://github.com/LeXuanQue/<repo-name>) -->
+| **IELTS Coach AI** | Coaching app for Reading, Listening, Vocabulary, Writing and Speaking | Team lead, RAG core (course team project) | FastAPI, ChromaDB, Whisper, LLM APIs |
+| [**tokentax**](https://github.com/LeXuanQue/tokentax) | Measure and reduce the extra token cost LLMs charge for non-English text | Open source | Python |
+| [**SEA Sustainability Dashboard**](https://lexuanque.github.io/sea-resource-sustainability-viz/) | Viet Nam against 7 Southeast Asian countries on 12 World Bank indicators, 1990–2023 | Page structure and main charts (team of four) | JavaScript, D3.js |
+| **MovieLens 1M Promotion Analysis** | Which film genres to promote to which audience | Data analyst: cleaning, profiling, descriptive statistics | Python |
 
 ## Tech
 
@@ -46,20 +47,15 @@ An interaction design for EEG-based triage support that checks signal quality fi
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-**Areas:** machine learning · retrieval-augmented generation · EEG signal processing · data visualization · algorithms and data structures
-
-## Currently
-
-- 🔭 Shipping the Reading + Vocabulary MVP of IELTS Coach AI
-- 📊 Building the SEA sustainability visualization with a team of four
-- 🌱 Following a structured AI engineer roadmap: Python, DSA, C++, ML breadth, portfolio projects
+**Areas:** machine learning · model evaluation and conformal prediction · retrieval-augmented generation · EEG signal processing · data visualization
 
 ## GitHub stats
 
@@ -71,16 +67,3 @@ An interaction design for EEG-based triage support that checks signal quality fi
 ---
 
 <p align="center">Open to AI/ML internships and research collaborations · <a href="mailto:vantrung66055@gmail.com">get in touch</a></p>
-**LeXuanQue/LeXuanQue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
